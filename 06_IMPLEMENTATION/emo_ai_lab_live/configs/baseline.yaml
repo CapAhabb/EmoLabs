@@ -1,0 +1,14 @@
+architecture: "A"
+spec_version: "0.1-audit-aligned"
+dt: 1.0
+integration_method: "rk4"
+boundary_policy: "strict_exact"
+provenance_policy: "strict_corroborated"
+primary:
+  lambda_0: [0.05, 0.05, 0.05, 0.05, 0.05, 0.05]
+  kappa_0: [0.20, 0.20, 0.20, 0.20, 0.20, 0.20]
+baseline:
+  policy: "gated_slow_ema"
+  tau_B: [600.0, 600.0, 600.0, 600.0, 600.0, 600.0]
+  min_dwell_time: 30.0
+  min_displacement: 0.10

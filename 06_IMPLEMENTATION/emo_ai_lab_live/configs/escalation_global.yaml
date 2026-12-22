@@ -1,0 +1,24 @@
+architecture: "B1"
+spec_version: "0.1-audit-aligned"
+dt: 1.0
+integration_method: "rk4"
+boundary_policy: "clamped_baseline"
+provenance_policy: "strict_corroborated"
+primary:
+  lambda_0: [0.05, 0.05, 0.05, 0.05, 0.05, 0.05]
+  kappa_0: [0.20, 0.20, 0.20, 0.20, 0.20, 0.20]
+escalation:
+  alpha_up: 0.08
+  alpha_down: 0.005
+  theta_rel: [0.30, 0.30, 0.30, 0.30, 0.30, 0.30]
+  power_p: 1.5
+  shock_eta: 0.20
+  coincidence_gamma: 0.25
+  mod_lambda: [2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+  mod_kappa: [1.5, 1.5, 1.5, 1.5, 1.5, 1.5]
+  modulation_law: "bounded_hill"
+  delta_lambda_max: [0.50, 0.50, 0.50, 0.50, 0.50, 0.50]
+  delta_kappa_max: [0.60, 0.60, 0.60, 0.60, 0.60, 0.60]
+  k_sat_lambda: 0.35
+  k_sat_kappa: 0.25
+  hill_n: 1.0
